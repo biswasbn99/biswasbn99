@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About
 
-Computer Science and Engineering graduate (**CGPA 3.86 / 4.00**, IUBAT) specializing in **cross-platform mobile development with Flutter and Dart**. I build production-style applications with authentication, real-time data, REST API integration, payment gateways and AI-assisted features, structured with feature-first architecture and Provider state management.
+Computer Science and Engineering graduate (**CGPA 3.87 / 4.00**, IUBAT) specializing in **cross-platform mobile development with Flutter and Dart**. I build production-style applications with authentication, real-time data, REST API integration, payment gateways and AI-assisted features, structured with feature-first architecture and Provider state management.
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Flutter%20%26%20Dart-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Focus"/>
